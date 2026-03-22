@@ -1,0 +1,56 @@
+REGEDIT4
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]
+
+"Scancode Map"=hex:00,00,00,00,00,00,00,00,02,00,00,00,34,00,53,00,00,00,00,00
+
+
+
+
+ab hier löschen!!!
+
+
+
+
+
+Erläuterung Variante "Punkt statt Komma auf dem Ziffernblock": 
+
+"Scancode Map"=hex:00,00,00,00,00,00,00,00,02,00,00,00,34,00,53,00,00,00,00,00
+
+00,02 = es wird eine Taste umbelegt
+
+34,00 = neue Funktion ".(Punkt)" 
+53,00 = auf die Taste ",(Komma Ziffernblock)" legen
+
+
+
+
+
+Erläuterung Variante "Punkt statt Komma und Komma statt Plus auf dem Ziffernblock ": 
+
+"Scancode Map"=hex:00,00,00,00,00,00,00,00,03,00,00,00,33,00,4E,00,34,00,53,00,00,00,00,00
+
+00,03 = es werden zwei Tasten umbelegt
+
+34,00 = neue Funktion "." (Punkt) 
+53,00 = auf die Taste "," (Komma Ziffernblock)" legen
+
+und
+
+33,00 = neue Funktion "," (Komma)" 
+4E,00 = auf die Taste "+" (Plus Ziffernblock)" legen
+
+
+
+
+
+Quellen:
+
+Artikel: "Dezimalpunkt statt Komma im Zehnertastaturfeld":
+http://www.winfaq.de/faq_html/Content/tip1000/onlinefaq.php?h=tip1090.htm
+
+ScanCodeTabelle: 
+http://www.winfaq.de/faq_html/Content/tip1500/onlinefaq.php?h=tip1576.htm
+
+Erläuterung zur ScanCodeTabelle:
+http://www.winfaq.de/faq_html/Content/tip1500/onlinefaq.php?h=tip1575.htm
